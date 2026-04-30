@@ -1,0 +1,137 @@
+/* === Character Animations === */
+
+/* Car */
+@keyframes carBounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes wheelSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes carWobble {
+  0%, 100% { transform: rotate(-1deg) translateY(0); }
+  50% { transform: rotate(1deg) translateY(-3px); }
+}
+@keyframes exhaustPuff {
+  0% { opacity: 0.6; transform: scale(0.5) translateX(0); }
+  100% { opacity: 0; transform: scale(1.5) translateX(-20px); }
+}
+
+/* Dog */
+@keyframes dogTrot {
+  0%, 100% { transform: translateY(0px) rotate(-1deg); }
+  25% { transform: translateY(-5px) rotate(0deg); }
+  50% { transform: translateY(0px) rotate(1deg); }
+  75% { transform: translateY(-3px) rotate(0deg); }
+}
+@keyframes tailWag {
+  0%, 100% { transform: rotate(-30deg); transform-origin: top left; }
+  50% { transform: rotate(30deg); transform-origin: top left; }
+}
+@keyframes legSwing {
+  0%, 100% { transform: rotate(20deg); }
+  50% { transform: rotate(-20deg); }
+}
+@keyframes legSwingAlt {
+  0%, 100% { transform: rotate(-20deg); }
+  50% { transform: rotate(20deg); }
+}
+@keyframes riderBounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-3px); }
+}
+@keyframes earFlop {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(8deg); }
+}
+
+/* Baby */
+@keyframes babyRoll {
+  0% { transform: rotate(0deg) translateX(0px); }
+  25% { transform: rotate(90deg) translateX(8px); }
+  50% { transform: rotate(180deg) translateX(16px); }
+  75% { transform: rotate(270deg) translateX(8px); }
+  100% { transform: rotate(360deg) translateX(0px); }
+}
+@keyframes logRoll {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+@keyframes babyArm {
+  0%, 100% { transform: rotate(-20deg); }
+  50% { transform: rotate(20deg); }
+}
+@keyframes babyHappy {
+  0%, 100% { transform: scale(1) rotate(-2deg); }
+  50% { transform: scale(1.05) rotate(2deg); }
+}
+
+/* Shared */
+@keyframes characterFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes cloud {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100px); }
+}
+@keyframes starTwinkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(0.7); }
+}
+@keyframes grassSway {
+  0%, 100% { transform: rotate(-5deg); transform-origin: bottom; }
+  50% { transform: rotate(5deg); transform-origin: bottom; }
+}
+@keyframes sunRays {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes birdsFloat {
+  0% { transform: translateX(0) translateY(0); }
+  25% { transform: translateX(20px) translateY(-10px); }
+  50% { transform: translateX(40px) translateY(0); }
+  75% { transform: translateX(20px) translateY(10px); }
+  100% { transform: translateX(0) translateY(0); }
+}
+@keyframes butterflyWing {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.3); }
+}
+@keyframes starFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.8; }
+  50% { transform: translateY(-15px) rotate(180deg); opacity: 1; }
+}
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* Era transition fade */
+@keyframes eraFadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Portal glow */
+@keyframes portalGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255,255,255,0.4), 0 0 40px rgba(255,255,255,0.2); }
+  50% { box-shadow: 0 0 40px rgba(255,255,255,0.8), 0 0 80px rgba(255,255,255,0.4); }
+}
+@keyframes portalFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+/* Road dashes */
+@keyframes roadDash {
+  from { transform: translateX(0); }
+  to { transform: translateX(-80px); }
+}
+
+/* Scroll hint */
+@keyframes scrollHint {
+  0%, 100% { transform: translateX(0); opacity: 1; }
+  50% { transform: translateX(15px); opacity: 0.6; }
+}
